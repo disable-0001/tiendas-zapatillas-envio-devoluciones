@@ -4,6 +4,8 @@ An open table with the terms of 71 online shops for sneakers and sportswear: del
 
 HYPEIBIZA read the published terms of each shop between September and December 2026. Each row has the address of the shop page and the date. [Versión en español](README.md).
 
+**Use it in the browser:** [delivery cost calculator](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/), [shops that deliver to the Canary Islands](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/canary-islands/), [shops that deliver to Mallorca, Ibiza and Menorca](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/en/balearic-islands/).
+
 ## Which sneaker shops deliver to the Canary Islands?
 
 **Yes, 20 shops** (with the standard cost when the shop publishes it): ADS Running Shop; ASOS; buyLOPEZ (free); Decathlon; El Corte Inglés; Foot District (€13.95); Footshop; Futbolemotion (€9.99); Futbolfactory; JD Sports (€7); MBT; Mustang (€4); Outlet46 (€10.99); Padel ProShop (€15); PadelNuestro (€19.95); Shedmarks (€22.90); Sivasdescalzo; Spartoo (€15.99); Sports Direct; ULANKA (€3.95).
