@@ -4,6 +4,7 @@ Tabla abierta con las condiciones de 71 tiendas online de zapatillas y ropa depo
 
 HYPEIBIZA leyó las condiciones publicadas por cada tienda entre septiembre y diciembre de 2026. Cada fila lleva la dirección de la página de la tienda y la fecha de lectura. [English version](README.en.md).
 
+- **Página con calculadora:** [envío de tu pedido en 71 tiendas](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/) · [Canarias](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/canarias/) · [Baleares](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/baleares/)
 - Datos: [delivery_returns_spain.csv](delivery_returns_spain.csv) · [delivery_returns_spain.json](delivery_returns_spain.json)
 
 ## ¿Qué tiendas de zapatillas envían a Canarias?
