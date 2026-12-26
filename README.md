@@ -134,6 +134,7 @@ Una celda vacía significa que las páginas que leímos no dan ese dato. No sign
 
 ## Más datos
 
+- El [estudio de envíos a las islas](https://hypeibiza.com/es/data/delivery) de HYPEIBIZA (27 de octubre de 2026) contó 57 tiendas y encontró 10 que envían a Canarias por escrito y 22 que las excluyen. Esta tabla usa lecturas posteriores y más tiendas, por eso sus cifras son más altas.
 - Comparador de precios con el envío incluido: [hypeibiza.com](https://hypeibiza.com/). Todas las tiendas: [hypeibiza.com/es/shops](https://hypeibiza.com/es/shops).
 - [Tallas EU, US y UK de 15 marcas](https://github.com/disable-0001/sneaker-size-charts) y [precios de zapatillas en Europa](https://github.com/disable-0001/sneaker-price-data).
 

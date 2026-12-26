@@ -105,4 +105,6 @@ Bikila asks you to contact the shop first. The other 18 shops do not name the Ca
 
 An empty cell means that the pages that we read do not give the figure. It does not mean "no". The CSV file also has notes, for example rates for members. Shops change their rates: check the total in the basket before you pay.
 
+The [HYPEIBIZA study on delivery to the islands](https://hypeibiza.com/data/delivery) of 27 October 2026 counted 57 shops: 10 deliver to the Canary Islands in writing and 22 exclude them. This table uses later reads and more shops, so its figures are higher.
+
 [HYPEIBIZA](https://hypeibiza.com/en), a sneaker price comparison site, maintains this repository and can earn a commission from some shops. Licence: [CC BY 4.0](LICENSE), with a link to https://hypeibiza.com/shops.
